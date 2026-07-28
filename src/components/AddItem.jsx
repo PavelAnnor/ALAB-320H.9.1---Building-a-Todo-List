@@ -15,8 +15,7 @@ export default function AddItem() {
   function handleClick(e) {
     e.preventDefault();
     setItemsArray([...itemsArray, addItemInput.current.value]);
-
-   
+    addItemInput.current.value = ""
   }
   
 
